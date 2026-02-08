@@ -1,0 +1,12 @@
+services:
+  livebook:
+    image: xxmymxue/livebook:0.15.2
+    ports:
+      - 8091:8091
+    environment:
+      - LIVEBOOK_PORT=8090
+      - LIVEBOOK_IFRAME_PORT=8091
+      - LIVEBOOK_PASSWORD="lacycatcloud"
+    volumes:
+      - ./data:/data
+
